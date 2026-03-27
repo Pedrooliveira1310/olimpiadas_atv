@@ -1,0 +1,230 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+header{
+    position: absolute;
+    width: 100%;
+    z-index: 10;
+    padding: 20px 60px;
+    
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav button {
+    background: #ff5a5f;
+}
+
+nav img {
+    width: 120px;
+}
+
+.texto {
+    height: 100vh;
+    display: flex;
+    background: url('../../assets/images/header.jpg');
+    background-size: cover;
+    background-position: center;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+
+.texto h1 {
+    font-size: 50px;
+    color: white;
+    max-width: 800px;
+}
+
+.texto p {
+    color: white;
+    margin: 20px 0;
+}
+
+.botao1 {
+    background: #ff5a5f;
+}
+
+.consultar {
+    background: white;
+    padding: 30px;
+    width: 80%;
+    margin: -50px auto 50px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    color: white;
+    background: #ff5a5f;
+    cursor: pointer;
+}
+
+.consultar button {
+    background: #ff5a5f;
+}
+
+.consultar form {
+    display: flex;
+    gap: 10px;
+}
+
+.consultar input {
+    padding: 10px;
+    width: 100%;
+}
+
+.destinos {
+    padding: 60px;
+}
+
+.destinos header {
+    position: static;
+    margin-bottom: 30px;
+}
+
+.destinos .cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.destinos article {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.destinos img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.destinos figcaption {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #007BFF;
+    color: white;
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+.destinos p {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    color: white;
+    font-weight: bold;
+}
+
+section:nth-of-type(4) {
+    padding: 60px;
+    background: #f8f8f8;
+}
+
+section:nth-of-type(4) article {
+    display: inline-block;
+    width: 30%;
+    margin-right: 2%;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+section:nth-of-type(4) img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+section:nth-of-type(4) h3 {
+    padding: 15px;
+}
+.atividades {
+    display: flex;
+    justify-content: space-between;
+    padding: 40px;
+}
+
+.atividades article {
+    text-align: center;
+}
+
+section:nth-of-type(6) {
+    padding: 60px;
+}
+
+section:nth-of-type(6) article {
+    display: inline-block;
+    width: 30%;
+    margin-right: 2%;
+}
+
+section:nth-of-type(6) img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding: 40px;
+}
+
+.galeria img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+footer {
+    background: #1c1c1c;
+    color: white;
+    padding: 40px;
+}
+
+footer section {
+    margin-bottom: 20px;
+}
+
+footer input {
+    padding: 10px;
+    width: 70%;
+}
+
+footer button {
+    background: #ff5a5f;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
